@@ -64,6 +64,6 @@ export const truths = [
   {
     n: "06",
     title: "Na final message",
-    body: "Love You 🫂🖤",
+    body: "Love You Sita🫂🖤",
   },
 ];
